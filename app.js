@@ -50,7 +50,7 @@ const facturas = [
     adicional18: "Predio 001-A",
     adicional19: "Barrio El Centro",
     adicional20: "Ciudad Medellin",
-    fecha: "2024-01-15"
+    fecha: "2024-01-15T08:30:00Z"
   },
   {
     id_factura: "002",
@@ -88,7 +88,7 @@ const facturas = [
     adicional18: "Predio 002-B",
     adicional19: "Barrio Las Palmas",
     adicional20: "Ciudad Bogota",
-    fecha: "2024-02-01"
+    fecha: "2024-02-01T08:30:00Z"
   },
   {
     id_factura: "003",
@@ -126,7 +126,7 @@ const facturas = [
     adicional18: "",
     adicional19: "Barrio Industrial",
     adicional20: "Ciudad Cali",
-    fecha: "2024-03-01"
+    fecha: "2024-03-01T08:30:00Z"
   },
   {
     id_factura: "004",
@@ -164,7 +164,7 @@ const facturas = [
     adicional18: "",
     adicional19: "Barrio Poblado",
     adicional20: "Ciudad Medellin",
-    fecha: "2024-04-01"
+    fecha: "2024-04-01T08:30:00Z"
   },
   {
     id_factura: "005",
@@ -202,7 +202,7 @@ const facturas = [
     adicional18: "Codigo estudiante 20190045",
     adicional19: "Barrio Laureles",
     adicional20: "Ciudad Bogota",
-    fecha: "2024-01-10"
+    fecha: "2024-01-10T08:30:00Z"
   },
   {
     id_factura: "006",
@@ -240,7 +240,7 @@ const facturas = [
     adicional18: "Codigo alumno 20110078",
     adicional19: "Barrio Bello",
     adicional20: "Ciudad Barranquilla",
-    fecha: "2024-05-01"
+    fecha: "2024-05-01T08:30:00Z"
   },
   {
     id_factura: "007",
@@ -278,7 +278,7 @@ const facturas = [
     adicional18: "Direccion Cra 50 #80-23",
     adicional19: "Barrio Estadio",
     adicional20: "Ciudad Pereira",
-    fecha: "2024-06-01"
+    fecha: "2024-06-01T08:30:00Z"
   },
   {
     id_factura: "008",
@@ -316,7 +316,7 @@ const facturas = [
     adicional18: "Codigo autorización 88765",
     adicional19: "Sede Norte",
     adicional20: "Ciudad Cali",
-    fecha: "2024-07-20"
+    fecha: "2024-07-20T08:30:00Z"
   },
   {
     id_factura: "009",
@@ -354,7 +354,7 @@ const facturas = [
     adicional18: "Direccion Cl 12 #45-67",
     adicional19: "Barrio Chapinero",
     adicional20: "Ciudad Bogota",
-    fecha: "2024-08-01"
+    fecha: "2024-08-01T08:30:00Z"
   },
   {
     id_factura: "010",
@@ -392,7 +392,7 @@ const facturas = [
     adicional18: "Direccion Av 80 #20-10",
     adicional19: "Barrio Laureles",
     adicional20: "Ciudad Medellin",
-    fecha: "2024-09-01"
+    fecha: "2024-09-01T08:30:00Z"
   }
 ];
 
